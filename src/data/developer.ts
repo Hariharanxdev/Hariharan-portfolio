@@ -52,6 +52,7 @@ import image3 from '../assets/image3.png?url';
 import image4 from '../assets/image4.png?url';
 import image5 from '../assets/image5.jpg?url';
 import image6 from '../assets/image6.jpg?url';
+import image7 from '../assets/image 7.png?url';
 
 
 export const developerInfo: DeveloperInfo = {
@@ -89,6 +90,7 @@ I have experience working with Python, SQL, ReactJS, Django and I am currently f
 };
 
 export const projects: Project[] = [
+  
   {
     id: '1',
     title: 'Online Unused Medicine Donation for NGOs',
@@ -149,6 +151,26 @@ export const projects: Project[] = [
     coverImage: image3,
     //year: '',
     sourceCode: 'https://github.com/Hariharanxdev/Medicine-Plant-Identification-Using-CNN-and-OPEN-CV.git'
+  },
+  {
+    id: '7',
+    title: 'AI-Powered Resume Screnning',
+    slug: 'ai-powered-resume-screening',
+    description: 'AI-powered resume screening platform that analyzes resumes against job descriptions using LLM and RAG, extracts candidate details, and generates suitability scores and interview questions.',
+
+    longDescription: 'Developed an AI-powered resume screening platform using LLM and RAG to analyze resumes against job descriptions and extract candidate skills, experience, education, and projects. Implemented intelligent candidate scoring based on job requirements and generated technical, project, scenario-based, and HR interview questions with ideal answer points. Built a recruiter-focused Streamlit interface for candidate screening, interview generation, evaluation, ranking, and professional final report generation.',
+
+    techStack: ['Python', 'Streamlit', 'Groq', 'LLM', 'RAG'],
+    features: [
+      'AI-powered resume screening and candidate analysis',
+  'Resume and job description matching with suitability scoring',
+  'AI-generated technical, project, scenario-based, and HR questions',
+  'Ideal answer points for each interview question',
+  'Recruiter-friendly candidate ranking and interview report generation'
+    ],
+    category: 'ai',
+    coverImage: image7,
+    sourceCode: 'https://github.com/Hariharanxdev/AI-RESUME-SCRENNIG.git'
   },
   {
     id: '4',
@@ -239,7 +261,7 @@ export const domains = [
   },
   {
     name: 'Artificial Intelligence',
-    description: 'Machine Learning, Deep Learning, NLP, Computer Vision',
+    description: 'LLM, RAG, Machine Learning, Deep Learning, NLP, Computer Vision',
     icon: 'ai'
   },
   {
@@ -271,6 +293,12 @@ export const skills = [
     category: 'technical',
     description: 'Web Development Framework',
     icon: 'django'
+  },
+  {
+    name: 'Gen AI',
+    category: 'technical',
+    description: 'LLM,RAG,Pipeline,Prompt Engineering',
+    icon: 'ai'
   },
   {
     name: 'JavaScript (ES6+)',
